@@ -1,7 +1,7 @@
 
 let 快速订阅访问入口 = ['auto'];
 let addresses = [];
-let addressesapi = ["https://cdn.jsdelivr.net/gh/1988xlp/WorkerVless2sub@main/ALL-2026-11-15.txt?v=20261115"];
+let addressesapi = ["https://cdn.jsdelivr.net/gh/1988xlp/WorkerVless2sub@main/ALL-2026-12-11.txt?v=20261211"];
 
 let addressesnotls = [];
 let addressesnotlsapi = [];
